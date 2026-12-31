@@ -1,0 +1,21 @@
+# Cloudflare Pages caching & byte-range streaming headers
+# Note: assets-static/404.html disables SPA 200-OK fallback so missing assets return real 404 (never cache-poisoned).
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/audio/*
+  Cache-Control: public, max-age=2592000
+  Accept-Ranges: bytes
+
+/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/index.html
+  Cache-Control: public, max-age=0, must-revalidate
+
+/depart/
+  Cache-Control: public, max-age=0, must-revalidate
+
+/depart/index.html
+  Cache-Control: public, max-age=0, must-revalidate

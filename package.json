@@ -1,0 +1,18 @@
+{
+  "name": "21st-century-romantic",
+  "version": "1.0.0",
+  "description": "21世纪浪漫主义者 — Interactive 3D WebGL Moonlit Sanctuary with Three.js, GLSL Blue-Green Aurora, Winter Snow & Real Piano Acoustics",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "node --test",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "vite": "^8.4.6"
+  }
+}

@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Melody Bunny — Two Snuggled Kittens">
+  <defs>
+    <radialGradient id="paper" cx="50%" cy="38%" r="72%">
+      <stop offset="0%" stop-color="#fffdfb"/>
+      <stop offset="68%" stop-color="#fff8f4"/>
+      <stop offset="100%" stop-color="#faece7"/>
+    </radialGradient>
+    <radialGradient id="mochiCoat" cx="46%" cy="36%" r="64%">
+      <stop offset="0%" stop-color="#fffaf8"/>
+      <stop offset="66%" stop-color="#ffe7e9"/>
+      <stop offset="100%" stop-color="#f8d2d7"/>
+    </radialGradient>
+    <radialGradient id="lunaCoat" cx="54%" cy="36%" r="64%">
+      <stop offset="0%" stop-color="#fff8ee"/>
+      <stop offset="64%" stop-color="#f6e4d2"/>
+      <stop offset="100%" stop-color="#e9ceb8"/>
+    </radialGradient>
+    <clipPath id="lunaEarClip">
+      <path d="M0 -9.5 C3.2 -9.5 5.2 -9.0 6.2 -8.4 Q8.6 -14.2 10.6 -16.2 Q11.7 -17.1 12.1 -15.5 Q13.0 -10.8 12.3 -4.6 C14.4 0.4 13.2 11.2 0 11.2 C-13.2 11.2 -14.4 0.4 -12.3 -4.6 Q-13.0 -10.8 -12.1 -15.5 Q-11.7 -17.1 -10.6 -16.2 Q-8.6 -14.2 -6.2 -8.4 C-5.2 -9.0 -3.2 -9.5 0 -9.5 Z"/>
+    </clipPath>
+  </defs>
+
+  <!-- Warm cotton-paper tile & antique-brass hairline frame -->
+  <rect width="64" height="64" rx="16" fill="url(#paper)"/>
+  <rect x="2.6" y="2.6" width="58.8" height="58.8" rx="13.4" fill="none" stroke="#c89b6e" stroke-opacity="0.44" stroke-width="1"/>
+
+  <!-- Subtle atmospheric accents -->
+  <path fill="#c89b6e" d="M51.8 10.2l1.0 2.55 2.55 1.0-2.55 1.0-1.0 2.55-1.0-2.55-2.55-1.0 2.55-1.0Z"/>
+  <circle cx="11.6" cy="14.2" r="1.2" fill="#c89b6e" opacity="0.56"/>
+  <path fill="#e7a6b2" d="M32 13.6c-.85-1.35-2.85-1.1-2.85.55 0 1.45 1.7 2.55 2.85 3.4 1.15-.85 2.85-1.95 2.85-3.4 0-1.65-2-1.9-2.85-.55Z"/>
+
+  <!-- Right Kitten: Luna (honey-oat cream with plum-cocoa ear points) -->
+  <g transform="translate(43.2 38.2) rotate(-5) scale(0.86)">
+    <path fill="url(#lunaCoat)" d="M0 -9.5 C3.2 -9.5 5.2 -9.0 6.2 -8.4 Q8.6 -14.2 10.6 -16.2 Q11.7 -17.1 12.1 -15.5 Q13.0 -10.8 12.3 -4.6 C14.4 0.4 13.2 11.2 0 11.2 C-13.2 11.2 -14.4 0.4 -12.3 -4.6 Q-13.0 -10.8 -12.1 -15.5 Q-11.7 -17.1 -10.6 -16.2 Q-8.6 -14.2 -6.2 -8.4 C-5.2 -9.0 -3.2 -9.5 0 -9.5 Z"/>
+    <g clip-path="url(#lunaEarClip)">
+      <path fill="#7c566a" opacity="0.72" d="M-15 -18 H-5.2 Q-7.2 -11.4 -12.6 -9.4 Z M15 -18 H5.2 Q7.2 -11.4 12.6 -9.4 Z"/>
+      <path fill="#e5b3ba" opacity="0.82" d="M-10.3 -12.8 Q-10.6 -9.2 -9.6 -7.0 Q-8.0 -8.4 -7.3 -8.9 Z M10.3 -12.8 Q10.6 -9.2 9.6 -7.0 Q8.0 -8.4 7.3 -8.9 Z"/>
+    </g>
+    <path fill="none" stroke="#492c41" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M0 -9.5 C3.2 -9.5 5.2 -9.0 6.2 -8.4 Q8.6 -14.2 10.6 -16.2 Q11.7 -17.1 12.1 -15.5 Q13.0 -10.8 12.3 -4.6 C14.4 0.4 13.2 11.2 0 11.2 C-13.2 11.2 -14.4 0.4 -12.3 -4.6 Q-13.0 -10.8 -12.1 -15.5 Q-11.7 -17.1 -10.6 -16.2 Q-8.6 -14.2 -6.2 -8.4 C-5.2 -9.0 -3.2 -9.5 0 -9.5 Z"/>
+    <path fill="none" stroke="#9e7684" stroke-width="1.2" stroke-linecap="round" opacity="0.65" d="M-1.9 -8.0 Q-1.4 -6.4 -1.0 -5.6 M1.9 -8.0 Q1.4 -6.4 1.0 -5.6"/>
+    <ellipse cx="-7.6" cy="3.9" rx="2.6" ry="1.45" fill="#e9a8b3" opacity="0.58"/>
+    <ellipse cx="7.6" cy="3.9" rx="2.6" ry="1.45" fill="#e9a8b3" opacity="0.58"/>
+    <ellipse cx="-4.6" cy="0.9" rx="1.95" ry="2.15" fill="#3e2237"/>
+    <ellipse cx="4.6" cy="0.9" rx="1.95" ry="2.15" fill="#3e2237"/>
+    <circle cx="-5.25" cy="0.15" r="0.74" fill="#ffffff"/>
+    <circle cx="3.95" cy="0.15" r="0.74" fill="#ffffff"/>
+    <circle cx="-4.05" cy="1.65" r="0.34" fill="#fff3f4"/>
+    <circle cx="5.15" cy="1.65" r="0.34" fill="#fff3f4"/>
+    <path fill="#e392a2" d="M-1.15 2.5 Q0 2.0 1.15 2.5 L0 3.75 Z"/>
+    <path fill="none" stroke="#492c41" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M-2.7 5.0 Q-1.35 6.5 0 4.8 Q1.35 6.5 2.7 5.0"/>
+    <path fill="none" stroke="#492c41" stroke-width="1.15" stroke-linecap="round" opacity="0.75" d="M10.9 1.7 L15.2 0.8 M10.7 4.4 L15.0 5.0"/>
+  </g>
+
+  <!-- Left Kitten: Mochi (warm blush-cream with soft apricot tabby wisps) -->
+  <g transform="translate(20.8 37.4) rotate(4) scale(0.89)">
+    <path fill="url(#mochiCoat)" stroke="#492c41" stroke-width="2.35" stroke-linecap="round" stroke-linejoin="round" d="M0 -9.5 C3.2 -9.5 5.2 -9.0 6.2 -8.4 Q8.6 -14.2 10.6 -16.2 Q11.7 -17.1 12.1 -15.5 Q13.0 -10.8 12.3 -4.6 C14.4 0.4 13.2 11.2 0 11.2 C-13.2 11.2 -14.4 0.4 -12.3 -4.6 Q-13.0 -10.8 -12.1 -15.5 Q-11.7 -17.1 -10.6 -16.2 Q-8.6 -14.2 -6.2 -8.4 C-5.2 -9.0 -3.2 -9.5 0 -9.5 Z"/>
+    <path fill="#f4b6c1" opacity="0.86" d="M-10.3 -13.1 Q-10.7 -9.3 -9.7 -6.9 Q-8.1 -8.4 -7.3 -8.9 Z M10.3 -13.1 Q10.7 -9.3 9.7 -6.9 Q8.1 -8.4 7.3 -8.9 Z"/>
+    <path fill="none" stroke="#e4a9a2" stroke-width="1.2" stroke-linecap="round" opacity="0.82" d="M0 -8.7 V-5.7 M-2.6 -8.3 Q-2.2 -6.8 -1.8 -5.8 M2.6 -8.3 Q2.2 -6.8 1.8 -5.8"/>
+    <ellipse cx="-7.7" cy="3.9" rx="2.65" ry="1.45" fill="#efa8b5" opacity="0.62"/>
+    <ellipse cx="7.7" cy="3.9" rx="2.65" ry="1.45" fill="#efa8b5" opacity="0.62"/>
+    <ellipse cx="-4.6" cy="0.9" rx="2.0" ry="2.2" fill="#3e2237"/>
+    <ellipse cx="4.6" cy="0.9" rx="2.0" ry="2.2" fill="#3e2237"/>
+    <circle cx="-5.25" cy="0.12" r="0.76" fill="#ffffff"/>
+    <circle cx="3.95" cy="0.12" r="0.76" fill="#ffffff"/>
+    <circle cx="-4.05" cy="1.65" r="0.34" fill="#fff3f4"/>
+    <circle cx="5.15" cy="1.65" r="0.34" fill="#fff3f4"/>
+    <path fill="#ea98a8" d="M-1.15 2.5 Q0 2.0 1.15 2.5 L0 3.75 Z"/>
+    <path fill="none" stroke="#492c41" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" d="M-2.7 5.0 Q-1.35 6.5 0 4.8 Q1.35 6.5 2.7 5.0"/>
+    <path fill="none" stroke="#492c41" stroke-width="1.15" stroke-linecap="round" opacity="0.75" d="M-10.9 1.7 L-15.2 0.8 M-10.7 4.4 L-15.0 5.0"/>
+  </g>
+</svg>

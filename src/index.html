@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN" data-site="melody" data-sky="midnight">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#020e1f" id="theme-color-meta">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="21世纪浪漫主义者">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="description" content="月光海面、蓝绿极光、漫天灯火与千片冬雪里的两只小猫——360° 实时 3D WebGL 交互作品。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="21世纪浪漫主义者">
+  <meta property="og:description" content="月光海面、蓝绿极光、漫天灯火与千片冬雪里的两只小猫——360° 实时 3D WebGL 交互作品。">
+  <title>21世纪浪漫主义者</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg">
+  <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <!-- cinema-shell -->
+  <link rel="stylesheet" href="./styles/cinema.css">
+</head>
+<body>
+  <div id="boot-panel" role="status" hidden>
+    <span></span>
+    <button id="boot-retry" type="button">重新加载</button>
+  </div>
+  <noscript>请开启 JavaScript 后重新加载。</noscript>
+  <!-- Full-bleed WebGL Cinema 3D Host -->
+  <canvas id="webgl-canvas" aria-label="3D Cinema Scene"></canvas>
+  <audio id="bgm-audio" src="./audio/bgm-untitled-v2.mp3" preload="auto" loop playsinline hidden></audio>
+
+  <!-- Soft non-linear edge scrims & 35mm static film grain -->
+  <div class="cinema-scrim cinema-scrim--top" aria-hidden="true"></div>
+  <div class="cinema-scrim cinema-scrim--bottom" aria-hidden="true"></div>
+  <div class="cinema-grain" aria-hidden="true"></div>
+
+  <!-- Cinema Letterbox Opening Threshold -->
+  <div id="cinema-intro" class="cinema-intro" aria-hidden="true">
+    <div class="letterbox-top"></div>
+    <div class="intro-stage">
+      <span class="intro-ember"></span>
+      <p class="intro-kicker" hidden></p>
+      <div class="intro-title-mask">
+        <span class="intro-title">21世纪浪漫主义者</span>
+      </div>
+      <span class="intro-horizon"></span>
+      <p id="intro-tap-prompt" class="intro-tap-prompt" hidden>轻触任意处 · 伴着琴声进入</p>
+    </div>
+    <div class="letterbox-bottom"></div>
+  </div>
+
+  <!-- Ultra-Pure 4-Corner Gallery Overlay -->
+  <div id="cinema-hud" class="cinema-hud">
+    <header class="hud-corner hud-tl">
+      <h1 class="brand-title">21世纪浪漫主义者</h1>
+      <div id="ephemeris-line" class="ephemeris" hidden></div>
+    </header>
+
+    <div class="hud-corner hud-tr">
+      <button id="sky-toggle" class="hud-telemetry-btn" type="button" aria-label="切换天光时辰">
+        <span class="telemetry-dot" aria-hidden="true"></span>
+        <span id="sky-readout" class="sky-readout">月满中天</span>
+      </button>
+      <span class="hud-divider" aria-hidden="true"></span>
+      <button id="audio-toggle" class="audio-eq-btn" type="button" aria-label="开关声音" aria-pressed="false">
+        <span class="eq-bars" aria-hidden="true">
+          <i class="eq-bar eq-bar--1"></i>
+          <i class="eq-bar eq-bar--2"></i>
+          <i class="eq-bar eq-bar--3"></i>
+        </span>
+      </button>
+    </div>
+
+    <section class="hud-corner hud-bl" aria-label="电影字幕">
+      <div id="subtitle-wrap" class="subtitle-wrap" aria-live="polite">
+        <p id="subtitle-zh" class="subtitle-zh"></p>
+        <p id="subtitle-en" class="subtitle-en"></p>
+      </div>
+      <p id="hint-whisper" class="hint-whisper">360° 拖动环视 · 轻抚小猫 · 点卡片细看</p>
+    </section>
+
+    <nav id="kitten-dock" class="kitten-dock" aria-label="小猫互动">
+      <button class="kitten-dock-btn" type="button" data-duo="snuggle" aria-label="让两只小猫贴贴" aria-pressed="false">
+        <span class="kitten-dock-glyph" aria-hidden="true">♡</span> <span class="kitten-dock-label">贴贴</span>
+      </button>
+      <span class="kitten-dock-sep" aria-hidden="true"></span>
+      <button class="kitten-dock-btn" type="button" data-duo="hug" aria-label="让两只小猫抱抱" aria-pressed="false">
+        <span class="kitten-dock-label">抱抱</span>
+      </button>
+      <span class="kitten-dock-sep" aria-hidden="true"></span>
+      <button class="kitten-dock-btn" type="button" data-duo="tailTouch" aria-label="让两只小猫碰尾巴" aria-pressed="false">
+        <span class="kitten-dock-label">碰尾巴</span>
+      </button>
+      <span class="kitten-dock-sep" aria-hidden="true"></span>
+      <button class="kitten-dock-btn" type="button" data-duo="kiss" aria-label="让两只小猫亲亲" aria-pressed="false">
+        <span class="kitten-dock-label">亲亲</span>
+      </button>
+    </nav>
+
+    <div id="memoir-bar" class="memoir-bar" role="region" aria-label="诗意片段" hidden>
+      <button id="memoir-prev-btn" class="memoir-nav-btn" type="button" aria-label="上一条片段">‹</button>
+      <span id="memoir-counter" class="memoir-counter">01 / 36</span>
+      <button id="memoir-next-btn" class="memoir-nav-btn" type="button" aria-label="下一条片段">›</button>
+      <span class="memoir-divider" aria-hidden="true"></span>
+      <button id="memoir-exit-btn" class="memoir-exit-btn" type="button" aria-label="收起当前片段">×</button>
+    </div>
+  </div>
+
+  <div id="toast" class="cinema-toast" role="status" aria-live="polite"></div>
+
+  <div id="reticle-cursor" class="reticle-cursor" aria-hidden="true">
+    <span class="reticle-ring"></span>
+    <span class="reticle-core"></span>
+    <span id="reticle-tag" class="reticle-tag"></span>
+  </div>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

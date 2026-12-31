@@ -1,0 +1,19 @@
+21st-Century Romantic — Acoustic Audio Attribution
+===================================================
+
+All interactive acoustic samples are self-hosted real recordings (zero runtime
+external CDNs, zero electronic synth oscillators):
+
+1. Acoustic Yamaha C5 Piano Touches (`piano-*.mp3`)
+   - Source: Salamander Grand Piano V3 (Alexander Holm / Markus Fiedler, Tonejs/audio)
+   - License: CC-BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+
+2. Acoustic Concert Harp Touches (`harp-*.mp3`)
+   - Source: Versilian Studios Chamber Orchestra 2 — Community Edition (VSCO 2 CE)
+   - License: CC0 1.0 Universal
+
+3. Ocean Shore Tide, Soft Rain & Real Feline Purr (`tide.mp3`, `rain.mp3`, `purr.mp3`)
+   - Source: Wikimedia Commons (Public Domain)
+
+4. Background Piano Track (`bgm-untitled-v2.mp3`)
+   - Replace with your own licensed or original piano track for commercial/public redistribution.

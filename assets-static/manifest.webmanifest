@@ -1,0 +1,26 @@
+{
+  "name": "21世纪浪漫主义者",
+  "short_name": "21世纪浪漫主义者",
+  "description": "月光海面、蓝绿极光、漫天灯火与千片冬雪里的两只小猫——360° 实时 3D WebGL 交互作品。",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#03101e",
+  "theme_color": "#03101e",
+  "icons": [
+    {
+      "src": "./apple-touch-icon.png",
+      "sizes": "180x180",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
